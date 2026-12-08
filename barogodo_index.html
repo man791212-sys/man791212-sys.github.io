@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바로고도 - 지금 내 고도를 바로</title>
+<meta name="description" content="GPS와 기압 센서로 현재 고도와 좌표를 바로 보여 주는 안드로이드 고도계 앱">
+<meta name="theme-color" content="#03C75A">
+<link rel="icon" href="icon.png">
+<style>
+:root{--g:#03C75A;--gd:#02a74b;--gl:#e9f9f0;--t:#1b1d1f;--s:#5f6368;--b:#e5e8eb;--bg:#f7f8fa}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--t);background:#fff;line-height:1.7;word-break:keep-all}
+a{color:var(--gd)}
+header{position:sticky;top:0;background:rgba(255,255,255,.95);border-bottom:1px solid var(--b);z-index:10}
+.nav{max-width:880px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;color:var(--t);text-decoration:none}
+.brand img{width:28px;height:28px;border-radius:7px}
+.nav nav{margin-left:auto;display:flex;gap:16px;font-size:14px}
+.nav nav a{color:var(--s);text-decoration:none}
+.nav nav a.on,.nav nav a:hover{color:var(--g);font-weight:700}
+main{max-width:880px;margin:0 auto;padding:32px 20px 56px}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:19px;margin:36px 0 10px;padding-top:4px;border-top:1px solid var(--b);padding-top:24px}
+h3{font-size:16px;margin:20px 0 6px}
+.meta{color:var(--s);font-size:14px;margin-bottom:20px}
+.lead{background:var(--gl);border-radius:12px;padding:16px 18px;margin:16px 0 8px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}
+th,td{border:1px solid var(--b);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:700;white-space:nowrap}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+.toc{background:var(--bg);border-radius:12px;padding:14px 18px;font-size:14px}
+.toc ol{margin:6px 0 0}
+footer{border-top:1px solid var(--b);background:var(--bg);color:var(--s);font-size:13px}
+.foot{max-width:880px;margin:0 auto;padding:22px 20px;display:flex;flex-wrap:wrap;gap:8px 18px}
+.foot a{color:var(--s)}
+.foot .c{margin-left:auto}
+@media(max-width:560px){h1{font-size:24px}.nav nav{gap:12px;font-size:13px}.brand span{display:none}th{white-space:normal}.foot .c{margin-left:0;width:100%}}
+.hero{background:linear-gradient(160deg,#03C75A 0%,#02a74b 100%);color:#fff}
+.hero .in{max-width:880px;margin:0 auto;padding:56px 20px 60px;display:flex;align-items:center;gap:36px}
+.hero img{width:132px;height:132px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.18);flex:none}
+.hero h1{font-size:40px;margin:0;letter-spacing:-.5px}
+.hero p{font-size:18px;margin:8px 0 22px;opacity:.95}
+.btn{display:inline-block;background:#fff;color:#1b1d1f;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:12px;font-size:16px}
+.btn:hover{background:#f1f3f5}
+.small{font-size:13px;opacity:.85;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.card{border:1px solid var(--b);border-radius:14px;padding:18px}
+.card b{display:block;font-size:16px;margin:6px 0 4px}
+.card p{margin:0;color:var(--s);font-size:14px}
+.ic{display:inline-flex;width:38px;height:38px;border-radius:10px;background:var(--gl);color:var(--g);align-items:center;justify-content:center;font-size:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{border:1px solid var(--b);border-radius:999px;padding:6px 12px;font-size:14px}
+.chip.on{background:#1b1d1f;color:#fff;border-color:#1b1d1f}
+details{border-bottom:1px solid var(--b);padding:12px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--s);font-size:15px}
+@media(max-width:560px){.hero .in{flex-direction:column;text-align:center;padding:40px 20px 44px;gap:20px}.hero img{width:104px;height:104px;border-radius:24px}.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><a class="brand" href="index.html"><img src="icon.png" alt=""><span>바로고도</span></a><nav><a href="index.html" class="on">홈</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">서비스 약관</a></nav></div></header>
+<section class="hero"><div class="in">
+<img src="icon.png" alt="바로고도 아이콘">
+<div>
+<h1>바로고도</h1>
+<p>지금 내 고도와 좌표를 바로.<br>등산·여행·출장길에 쓰는 안드로이드 고도계</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.barogodo.altimeter">Google Play에서 받기</a>
+<div class="small">Android 전용 · 무료(광고 포함)</div>
+</div>
+</div></section>
+<main>
+<h2 style="border-top:0;padding-top:0;margin-top:0">주요 기능</h2>
+<div class="grid">
+<div class="card"><span class="ic">⛰</span><b>고도 측정 4가지</b><p>GPS+기압, GPS, 기압, 위치정보(지형 고도) 중에서 골라 볼 수 있어요. 기본은 GPS+기압이고, 기압 센서가 없는 폰은 GPS로 측정해요.</p></div>
+<div class="card"><span class="ic">📍</span><b>좌표와 주소</b><p>현재 위치의 위도·경도와 주소를 바로 보여 줘요. 길을 설명하거나 위치를 알려 줄 때 편해요.</p></div>
+<div class="card"><span class="ic">🗺</span><b>Google 지도</b><p>지도에서 내 위치를 보고, 원하는 지점을 눌러 그곳의 고도를 확인할 수 있어요.</p></div>
+<div class="card"><span class="ic">📈</span><b>고도 기록과 그래프</b><p>기록을 시작하면 경로와 고도 변화를 저장하고 그래프로 보여 줘요. 화면을 꺼도 계속 기록할 수 있어요.</p></div>
+<div class="card"><span class="ic">☁</span><b>클라우드 백업</b><p>끝난 기록을 서버에 자동으로 백업해요. Google 계정으로 로그인하면 기록을 계정에 묶어 둘 수 있어요.</p></div>
+<div class="card"><span class="ic">📏</span><b>단위 선택</b><p>미터·피트·야드 등 원하는 단위로 고도를 볼 수 있어요.</p></div>
+</div>
+
+<h2>고도는 이렇게 재요</h2>
+<div class="chips"><span class="chip on">GPS+기압</span><span class="chip">GPS</span><span class="chip">기압</span><span class="chip">위치정보</span></div>
+<ul>
+<li><b>GPS+기압</b>: GPS 고도를 기준으로, 기압 센서로 작은 높이 변화까지 부드럽게 따라가요.</li>
+<li><b>GPS</b>: 위성 신호로 잰 고도예요. 하늘이 트인 곳에서 정확해요.</li>
+<li><b>기압</b>: 폰의 기압 센서로 계산한 고도예요. 날씨(기압 변화)에 따라 달라질 수 있어요.</li>
+<li><b>위치정보</b>: 현재 좌표의 지형 고도를 Google에서 조회해요. 인터넷이 필요해요.</li>
+</ul>
+
+<h2>자주 묻는 질문</h2>
+<details><summary>고도가 실제와 조금 달라요.</summary><p>GPS는 건물 안이나 골짜기에서 오차가 커지고, 기압 고도는 날씨에 따라 바뀌어요. 화면 아래 비교 줄에서 다른 방식의 값과 견주어 보세요. 바로고도의 고도는 참고용이며 항공·구조 등 안전이 걸린 용도로 쓰면 안 돼요.</p></details>
+<details><summary>기압 센서가 없는 폰도 쓸 수 있나요?</summary><p>네. 이때는 GPS 고도가 기본으로 선택되고, 기압 방식은 쓸 수 없어요.</p></details>
+<details><summary>로그인을 꼭 해야 하나요?</summary><p>아니요. 로그인 없이 모든 기능을 쓸 수 있어요. 백업을 켜 두면 기기마다 익명 계정으로 기록이 백업되고, Google 로그인을 하면 그 기록이 계정에 연결돼요.</p></details>
+<details><summary>기록과 계정을 지우고 싶어요.</summary><p>기록은 앱의 기록 화면에서 지우면 서버 백업에서도 지워져요. 계정까지 지우려면 <a href="mailto:man791212@gmail.com?subject=%EB%B0%94%EB%A1%9C%EA%B3%A0%EB%8F%84%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">man791212@gmail.com</a>으로 로그인한 이메일 주소를 적어 보내 주세요. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 봐 주세요.</p></details>
+
+<h2>문의</h2>
+<p>앱 사용 중 불편한 점이나 바라는 기능은 앱의 <b>메뉴 &gt; 개선 요청</b> 또는 이메일 <a href="mailto:man791212@gmail.com">man791212@gmail.com</a>으로 알려 주세요.</p>
+</main>
+
+<footer><div class="foot"><a href="index.html">홈</a><a href="privacy.html"><b>개인정보처리방침</b></a><a href="terms.html">서비스 약관</a><a href="mailto:man791212@gmail.com">문의 man791212@gmail.com</a><span class="c">© 2026 바로고도</span></div></footer>
+</body>
+</html>
