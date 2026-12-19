@@ -1,11 +1,148 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <title>Mins Apps</title>
+<meta charset="utf-8">
+<title>Mins Apps 랜딩 페이지</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="6a55881c-bd4a-4587-9a5a-bc385192c700" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
 </head>
 <body>
-  <h1>안녕하세요!</h1>
-  <p>Mins Apps 입니다.</p>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3A4048}a:hover{color:#14171A}
+a:focus-visible{outline:3px solid #0E7A5A;outline-offset:3px;border-radius:8px}
+</style>
+</helmet>
+<div id="top" style="min-height: 100vh; background: #FAFAF7; color: #14171A; font-family: 'Noto Sans KR', system-ui, sans-serif; word-break: keep-all">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #14171A; min-height: 44px">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="{{accent}}"></rect><path d="M9 22V10l7 8 7-8v12" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.01em">Mins Apps</span>
+</a>
+<nav aria-label="주요 메뉴" style="display: flex; flex-wrap: wrap; gap: 4px">
+<a href="#about" style="padding: 12px 14px; text-decoration: none; font-size: 15px; font-weight: 500">소개</a>
+<a href="#apps" style="padding: 12px 14px; text-decoration: none; font-size: 15px; font-weight: 500">앱</a>
+<a href="#contact" style="padding: 12px 14px; text-decoration: none; font-size: 15px; font-weight: 500">문의</a>
+</nav>
+</header>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 104px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.12em; color: {{accent}}">ANDROID UTILITY APP MAKER</p>
+<h1 style="margin: 0; font-size: clamp(40px, 5.6vw, 68px); line-height: 1.18; font-weight: 800; letter-spacing: -0.03em">매일 쓰는 작은 도구를<br>제대로 만듭니다.</h1>
+<p style="margin: 0; max-width: 520px; font-size: 19px; line-height: 1.7; color: #4A5159">Mins Apps는 안드로이드 유틸리티 앱을 만드는 앱 메이커입니다. 꼭 필요한 기능만 담아, 가볍고 빠르게 동작하는 앱을 만듭니다.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
+<a href="#apps" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 12px; background: {{accent}}; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 700">앱 둘러보기</a>
+<a href="#contact" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 12px; border: 1.5px solid #CDD1CB; color: #14171A; text-decoration: none; font-size: 16px; font-weight: 700">문의하기</a>
+</div>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; justify-content: center">
+<div role="img" aria-label="유틸리티 앱 아이콘 일러스트" style="width: 100%; max-width: 420px; box-sizing: border-box; padding: 32px; border-radius: 32px; background: #14171A; display: flex; flex-direction: column; gap: 20px">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="aspect-ratio: 1 / 1; border-radius: 26px; background: {{accent}}; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2.5"></path><path d="M9.5 2.5h5"></path></svg></div>
+<div style="aspect-ratio: 1 / 1; border-radius: 26px; background: #F2C14E; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#14171A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3.5"></rect><path d="M8.5 12.5l2.5 2.5 5-6"></path></svg></div>
+<div style="aspect-ratio: 1 / 1; border-radius: 26px; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#14171A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"></rect><path d="M8.5 7.5h7"></path><path d="M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01" stroke-width="2.6"></path></svg></div>
+<div style="aspect-ratio: 1 / 1; border-radius: 26px; background: #2A2F35; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="5"></rect><circle cx="16.5" cy="12" r="3"></circle></svg></div>
+</div>
+<div style="display: flex; justify-content: space-between; font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 500; color: #B8BFC6"><span>Utility apps</span><span>for Android</span></div>
+</div>
+</div>
+</section>
+
+<section id="about" style="background: #FFFFFF; border-top: 1px solid #E4E6E1; border-bottom: 1px solid #E4E6E1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.12em; color: {{accent}}">OUR PRINCIPLES</p>
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.3; font-weight: 800; letter-spacing: -0.02em">작게, 단순하게, 오래 쓰게</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; padding: 32px; border-radius: 20px; background: #FAFAF7; border: 1px solid #E4E6E1; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 700; color: {{accent}}">01</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 700">가볍게</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4A5159">작은 용량, 빠른 실행. 휴대폰에 부담을 주지 않는 앱을 만듭니다.</p>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; padding: 32px; border-radius: 20px; background: #FAFAF7; border: 1px solid #E4E6E1; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 700; color: {{accent}}">02</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 700">단순하게</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4A5159">한 앱에는 한 가지 일. 설명 없이도 바로 쓸 수 있게 만듭니다.</p>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; padding: 32px; border-radius: 20px; background: #FAFAF7; border: 1px solid #E4E6E1; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 700; color: {{accent}}">03</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 700">꾸준하게</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4A5159">출시하고 끝내지 않습니다. 사용자 의견을 반영해 계속 다듬습니다.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="apps" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.12em; color: {{accent}}">APPS</p>
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.3; font-weight: 800; letter-spacing: -0.02em">곧 Google Play에서 만나요</h2>
+<p style="margin: 0; max-width: 560px; font-size: 17px; line-height: 1.7; color: #4A5159">첫 번째 앱들을 준비하고 있습니다. 출시 소식은 이곳에 가장 먼저 올라옵니다.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; padding: 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6E1; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<div data-picture-slot="contain" style="width: 64px; height: 64px; border-radius: 16px; background: #E6F2EC; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #3A4048">앱 아이콘</div>
+<span style="padding: 6px 12px; border-radius: 999px; background: #FFF4D6; color: #6B4F00; font-size: 13px; font-weight: 700">출시 준비 중</span>
+</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700">[앱 이름]</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4A5159">[앱 한 줄 소개]</p>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; padding: 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6E1; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<div data-picture-slot="contain" style="width: 64px; height: 64px; border-radius: 16px; background: #E6F2EC; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #3A4048">앱 아이콘</div>
+<span style="padding: 6px 12px; border-radius: 999px; background: #FFF4D6; color: #6B4F00; font-size: 13px; font-weight: 700">출시 준비 중</span>
+</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700">[앱 이름]</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4A5159">[앱 한 줄 소개]</p>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; padding: 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6E1; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<div data-picture-slot="contain" style="width: 64px; height: 64px; border-radius: 16px; background: #E6F2EC; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #3A4048">앱 아이콘</div>
+<span style="padding: 6px 12px; border-radius: 999px; background: #FFF4D6; color: #6B4F00; font-size: 13px; font-weight: 700">출시 준비 중</span>
+</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700">[앱 이름]</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4A5159">[앱 한 줄 소개]</p>
+</div>
+</div>
+</section>
+
+<section id="contact" style="background: #14171A; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 72px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.3; font-weight: 800; letter-spacing: -0.02em">앱에 대한 의견을 들려주세요</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #B8BFC6">버그 제보, 기능 제안, 사용 문의 모두 환영합니다.</p>
+</div>
+<a href="#contact" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 12px; background: #FFFFFF; color: #14171A; text-decoration: none; font-size: 17px; font-weight: 700">[이메일 주소]</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 28px; border-top: 1px solid #2E343B; font-size: 14px; color: #B8BFC6">
+<span>© 2026 Mins Apps</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<a href="#top" style="padding: 12px 10px; color: #B8BFC6; text-decoration: none">개인정보처리방침</a>
+<a href="#top" style="padding: 12px 10px; color: #B8BFC6; text-decoration: none">Google Play 개발자 페이지</a>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#0E7A5A","options":["#0E7A5A","#2457D6","#C2410C","#14171A"]},"$preview":{"width":1440,"height":2140}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#0E7A5A' };
+  }
+}
+</script>
 </body>
 </html>
